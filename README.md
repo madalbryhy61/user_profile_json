@@ -1,17 +1,72 @@
-# user_profile_json
+# User Profile JSON App
 
-A new Flutter project.
+A Flutter application for storing and managing users locally using JSON and File I/O.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## Features
 
-A few resources to get you started if this is your first Flutter project:
+- Add Users
+- Update Users
+- Delete Users
+- Search Users
+- Local JSON Storage
+- Persistent Data
+- Dark Mode
+- Input Validation
+- Modern UI Design
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technologies Used
+
+- Flutter
+- Dart
+- JSON Serialization
+- File I/O
+- path_provider
+- async / await
+
+---
+
+## Project Structure
+
+```text
+lib/
+│
+├── main.dart
+├── user.dart
+└── storage_service.dart
+```
+
+---
+
+## How It Works
+
+The app stores user data locally in a JSON file using:
+
+- dart:io
+- path_provider
+- jsonEncode()
+- jsonDecode()
+
+Data is saved permanently inside the device storage.
+
+---
+
+## Screenshots
+
+Add your screenshots here later.
+
+---
+
+## Author
+
+Emad Mohammed Al-Buraihi  
+Information Technology Student
+
+---
+
+## License
+
+This project is for educational purposes.
